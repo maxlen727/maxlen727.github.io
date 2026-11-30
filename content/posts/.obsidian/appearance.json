@@ -2,5 +2,6 @@
   "theme": "system",
   "textFontFamily": "LXGW Bright",
   "interfaceFontFamily": "鸿蒙黑体",
-  "baseFontSize": 17
+  "baseFontSize": 17,
+  "showRibbon": true
 }

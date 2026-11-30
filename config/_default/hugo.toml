@@ -5,6 +5,8 @@
 theme = "blowfish"                       # UNCOMMENT THIS LINE
 baseURL = "https://maxlen727.github.io/"
 defaultContentLanguage = "zh-cn"
+# Obsidian 模板不发布。用 ignoreFiles 而非 mounts 的 excludeFiles/files：前者在 0.153 起被移除，后者 0.153 才有，CI 还是 0.148
+ignoreFiles = ['content/posts/Templates/']
 
 # pluralizeListTitles = "true" # hugo function useful for non-english languages, find out more in  https://gohugo.io/getting-started/configuration/#pluralizelisttitles
 
@@ -90,4 +92,3 @@ weight = 10
 [[module.mounts]]
 source = "content"
 target = "content"
-excludeFiles = ["posts/Templates/default.md"]
